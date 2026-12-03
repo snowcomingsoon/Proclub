@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-03T21:38:28.000Z",
+  "capturedAt": "2026-12-03T21:57:41.000Z",
   "club": [
     {
       "bestDivision": "3",
@@ -11,36 +11,36 @@
       "finishesInDivision4Group1": "0",
       "finishesInDivision5Group1": "0",
       "finishesInDivision6Group1": "0",
-      "gamesPlayed": "127",
+      "gamesPlayed": "128",
       "gamesPlayedPlayoff": "15",
-      "goals": "362",
-      "goalsAgainst": "328",
+      "goals": "363",
+      "goalsAgainst": "331",
       "lastMatch0": "2",
       "lastMatch1": "2",
-      "lastMatch2": "3",
-      "lastMatch3": "2",
+      "lastMatch2": "2",
+      "lastMatch3": "3",
       "lastMatch4": "2",
       "lastMatch5": "-1",
       "lastMatch6": "-1",
       "lastMatch7": "-1",
       "lastMatch8": "-1",
       "lastMatch9": "-1",
-      "lastOpponent0": "6031",
-      "lastOpponent1": "355031",
-      "lastOpponent2": "484695",
-      "lastOpponent3": "1639814",
-      "lastOpponent4": "183169",
-      "lastOpponent5": "1958234",
-      "lastOpponent6": "1389319",
-      "lastOpponent7": "2157583",
-      "lastOpponent8": "175783",
-      "lastOpponent9": "1805709",
-      "leagueAppearances": "112",
-      "losses": "50",
+      "lastOpponent0": "757005",
+      "lastOpponent1": "6031",
+      "lastOpponent2": "355031",
+      "lastOpponent3": "484695",
+      "lastOpponent4": "1639814",
+      "lastOpponent5": "183169",
+      "lastOpponent6": "1958234",
+      "lastOpponent7": "1389319",
+      "lastOpponent8": "2157583",
+      "lastOpponent9": "175783",
+      "leagueAppearances": "113",
+      "losses": "51",
       "promotions": "5",
       "relegations": "1",
       "reputationtier": "1",
-      "skillRating": "1579",
+      "skillRating": "1569",
       "ties": "17",
       "unbeatenstreak": "0",
       "wins": "60",
@@ -49,7 +49,7 @@
   ],
   "collectionStatus": {
     "attempts": 1,
-    "checkedAt": "2026-12-03T21:38:28.000Z",
+    "checkedAt": "2026-12-03T21:57:41.000Z",
     "complete": true,
     "endpointFailures": {},
     "engine": "rust-collector",
@@ -576,8 +576,8 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 53,
-        "unit": "seconds"
+        "number": 20,
+        "unit": "minutes"
       },
       "timestamp": 1796333669
     },
@@ -1097,7 +1097,7 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 19,
+        "number": 39,
         "unit": "minutes"
       },
       "timestamp": 1796332535
@@ -1454,7 +1454,7 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 40,
+        "number": 59,
         "unit": "minutes"
       },
       "timestamp": 1796331307
@@ -4826,7 +4826,7 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 9,
+        "number": 10,
         "unit": "days"
       },
       "timestamp": 1795470789
@@ -50133,8 +50133,8 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 53,
-        "unit": "seconds"
+        "number": 20,
+        "unit": "minutes"
       },
       "timestamp": 1796333669
     },
@@ -50654,7 +50654,7 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 19,
+        "number": 39,
         "unit": "minutes"
       },
       "timestamp": 1796332535
@@ -51011,7 +51011,7 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 40,
+        "number": 59,
         "unit": "minutes"
       },
       "timestamp": 1796331307
@@ -54383,7 +54383,7 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 9,
+        "number": 10,
         "unit": "days"
       },
       "timestamp": 1795470789

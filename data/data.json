@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-03T01:59:27.000Z",
+  "capturedAt": "2026-12-03T02:05:35.000Z",
   "club": [
     {
       "bestDivision": "3",
@@ -49,7 +49,7 @@
   ],
   "collectionStatus": {
     "attempts": 1,
-    "checkedAt": "2026-12-03T01:59:27.000Z",
+    "checkedAt": "2026-12-03T02:05:35.000Z",
     "complete": true,
     "endpointFailures": {},
     "engine": "rust-collector",
@@ -2939,8 +2939,8 @@
               "kitThrdColor2": "7191854",
               "kitThrdColor3": "7191854",
               "kitThrdColor4": "7191854",
-              "seasonalKitId": "1085816832",
-              "seasonalTeamId": "132546",
+              "seasonalKitId": "1085841408",
+              "seasonalTeamId": "132549",
               "selectedKitType": "2",
               "stadName": "Estadio de nive"
             },
@@ -51097,8 +51097,8 @@
               "kitThrdColor2": "7191854",
               "kitThrdColor3": "7191854",
               "kitThrdColor4": "7191854",
-              "seasonalKitId": "1085816832",
-              "seasonalTeamId": "132546",
+              "seasonalKitId": "1085841408",
+              "seasonalTeamId": "132549",
               "selectedKitType": "2",
               "stadName": "Estadio de nive"
             },

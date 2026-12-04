@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-04T09:30:06.000Z",
+  "capturedAt": "2026-12-04T10:01:05.000Z",
   "club": [
     {
       "bestDivision": null,
@@ -49,7 +49,7 @@
   ],
   "collectionStatus": {
     "attempts": 1,
-    "checkedAt": "2026-12-04T09:30:06.000Z",
+    "checkedAt": "2026-12-04T10:01:05.000Z",
     "complete": true,
     "endpointFailures": {},
     "engine": "rust-collector",

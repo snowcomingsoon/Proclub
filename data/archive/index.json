@@ -1,6 +1,15 @@
 [
   {
     "goalsAgainst": 3,
+    "goalsFor": 0,
+    "matchId": "240314566700478",
+    "month": "2026-12",
+    "opponent": "South Warriors",
+    "result": "10",
+    "timestamp": 1796746437
+  },
+  {
+    "goalsAgainst": 3,
     "goalsFor": 1,
     "matchId": "230454884350497",
     "month": "2026-12",

@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-08T18:08:03.000Z",
+  "capturedAt": "2026-12-08T18:14:15.000Z",
   "club": [
     {
       "bestDivision": "3",
@@ -49,7 +49,7 @@
   ],
   "collectionStatus": {
     "attempts": 1,
-    "checkedAt": "2026-12-08T18:08:03.000Z",
+    "checkedAt": "2026-12-08T18:14:15.000Z",
     "complete": true,
     "endpointFailures": {},
     "engine": "rust-collector",
@@ -597,13 +597,13 @@
             "customKit": {
               "crestAssetId": "99120503",
               "crestColor": "13179675",
-              "customAwayKitId": "7859",
+              "customAwayKitId": "7858",
               "customKeeperKitId": "5029",
               "customKitId": "7635",
               "customThirdKitId": "7623",
               "dCustomKit": "0",
               "kitAColor1": "592653",
-              "kitAColor2": "6316123",
+              "kitAColor2": "4000545",
               "kitAColor3": "14356498",
               "kitAColor4": "16400136",
               "kitColor1": "15921906",
@@ -611,10 +611,10 @@
               "kitColor3": "592653",
               "kitColor4": "592653",
               "kitId": "1990656",
-              "kitThrdColor1": "7191854",
-              "kitThrdColor2": "592653",
+              "kitThrdColor1": "15921906",
+              "kitThrdColor2": "11385026",
               "kitThrdColor3": "15921906",
-              "kitThrdColor4": "13914459",
+              "kitThrdColor4": "592653",
               "seasonalKitId": "1076404224",
               "seasonalTeamId": "131397",
               "selectedKitType": "1",
@@ -810,7 +810,7 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 1,
+        "number": 2,
         "unit": "hours"
       },
       "timestamp": 1796746437
@@ -51389,13 +51389,13 @@
             "customKit": {
               "crestAssetId": "99120503",
               "crestColor": "13179675",
-              "customAwayKitId": "7859",
+              "customAwayKitId": "7858",
               "customKeeperKitId": "5029",
               "customKitId": "7635",
               "customThirdKitId": "7623",
               "dCustomKit": "0",
               "kitAColor1": "592653",
-              "kitAColor2": "6316123",
+              "kitAColor2": "4000545",
               "kitAColor3": "14356498",
               "kitAColor4": "16400136",
               "kitColor1": "15921906",
@@ -51403,10 +51403,10 @@
               "kitColor3": "592653",
               "kitColor4": "592653",
               "kitId": "1990656",
-              "kitThrdColor1": "7191854",
-              "kitThrdColor2": "592653",
+              "kitThrdColor1": "15921906",
+              "kitThrdColor2": "11385026",
               "kitThrdColor3": "15921906",
-              "kitThrdColor4": "13914459",
+              "kitThrdColor4": "592653",
               "seasonalKitId": "1076404224",
               "seasonalTeamId": "131397",
               "selectedKitType": "1",
@@ -51602,7 +51602,7 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 1,
+        "number": 2,
         "unit": "hours"
       },
       "timestamp": 1796746437

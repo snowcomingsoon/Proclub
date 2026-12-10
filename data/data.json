@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-10T18:29:28.000Z",
+  "capturedAt": "2026-12-10T18:32:34.000Z",
   "club": [
     {
       "bestDivision": "3",
@@ -49,7 +49,7 @@
   ],
   "collectionStatus": {
     "attempts": 1,
-    "checkedAt": "2026-12-10T18:29:28.000Z",
+    "checkedAt": "2026-12-10T18:32:34.000Z",
     "complete": true,
     "endpointFailures": {},
     "engine": "rust-collector",
@@ -2442,7 +2442,7 @@
               "kitColor2": "6316123",
               "kitColor3": "592653",
               "kitColor4": "15921906",
-              "kitId": "1974272",
+              "kitId": "1933313",
               "kitThrdColor1": "6885179",
               "kitThrdColor2": "4000545",
               "kitThrdColor3": "4000545",
@@ -2454,7 +2454,7 @@
             },
             "name": "FC Galados",
             "regionId": 5457237,
-            "teamId": 241
+            "teamId": 236
           },
           "gameNumber": "0",
           "goals": "3",
@@ -53234,7 +53234,7 @@
               "kitColor2": "6316123",
               "kitColor3": "592653",
               "kitColor4": "15921906",
-              "kitId": "1974272",
+              "kitId": "1933313",
               "kitThrdColor1": "6885179",
               "kitThrdColor2": "4000545",
               "kitThrdColor3": "4000545",
@@ -53246,7 +53246,7 @@
             },
             "name": "FC Galados",
             "regionId": 5457237,
-            "teamId": 241
+            "teamId": 236
           },
           "gameNumber": "0",
           "goals": "3",

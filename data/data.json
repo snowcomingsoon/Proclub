@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-11T01:17:57.000Z",
+  "capturedAt": "2026-12-11T01:33:12.000Z",
   "club": [
     {
       "bestDivision": "3",
@@ -49,7 +49,7 @@
   ],
   "collectionStatus": {
     "attempts": 1,
-    "checkedAt": "2026-12-11T01:17:57.000Z",
+    "checkedAt": "2026-12-11T01:33:12.000Z",
     "complete": true,
     "endpointFailures": {},
     "engine": "rust-collector",
@@ -2807,7 +2807,7 @@
               "seasonalKitId": "0",
               "seasonalTeamId": "0",
               "selectedKitType": "0",
-              "stadName": "Stade niveau 1"
+              "stadName": "Mercedes-Benz Stadium"
             },
             "name": "DzDz1962",
             "regionId": 5457237,
@@ -53599,7 +53599,7 @@
               "seasonalKitId": "0",
               "seasonalTeamId": "0",
               "selectedKitType": "0",
-              "stadName": "Stade niveau 1"
+              "stadName": "Mercedes-Benz Stadium"
             },
             "name": "DzDz1962",
             "regionId": 5457237,

@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-13T23:00:01.000Z",
+  "capturedAt": "2026-12-13T23:19:06.000Z",
   "club": [
     {
       "bestDivision": null,
@@ -49,7 +49,7 @@
   ],
   "collectionStatus": {
     "attempts": 1,
-    "checkedAt": "2026-12-13T23:00:01.000Z",
+    "checkedAt": "2026-12-13T23:19:06.000Z",
     "complete": true,
     "endpointFailures": {},
     "engine": "rust-collector",
@@ -4467,7 +4467,7 @@
               "kitColor2": "5775459",
               "kitColor3": "5775459",
               "kitColor4": "5775459",
-              "kitId": "1933312",
+              "kitId": "913776640",
               "kitThrdColor1": "12706617",
               "kitThrdColor2": "33627",
               "kitThrdColor3": "396864",
@@ -4479,7 +4479,7 @@
             },
             "name": "white feet team",
             "regionId": 1397052722,
-            "teamId": 236
+            "teamId": 111545
           },
           "gameNumber": "0",
           "goals": "3",
@@ -20280,7 +20280,7 @@
               "kitColor2": "5775459",
               "kitColor3": "5775459",
               "kitColor4": "5775459",
-              "kitId": "1933312",
+              "kitId": "913776640",
               "kitThrdColor1": "12706617",
               "kitThrdColor2": "33627",
               "kitThrdColor3": "396864",
@@ -20292,7 +20292,7 @@
             },
             "name": "white feet team",
             "regionId": 1397052722,
-            "teamId": 236
+            "teamId": 111545
           },
           "gameNumber": "0",
           "goals": "3",

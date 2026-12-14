@@ -1,6 +1,15 @@
 [
   {
     "goalsAgainst": 3,
+    "goalsFor": 2,
+    "matchId": "253502424780065",
+    "month": "2026-12",
+    "opponent": "Girondins FCGB",
+    "result": "2",
+    "timestamp": 1797284939
+  },
+  {
+    "goalsAgainst": 3,
     "goalsFor": 1,
     "matchId": "253574232120377",
     "month": "2026-12",

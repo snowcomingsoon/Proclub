@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-14T21:53:20.000Z",
+  "capturedAt": "2026-12-14T22:08:41.000Z",
   "club": [
     {
       "bestDivision": "3",
@@ -11,45 +11,45 @@
       "finishesInDivision4Group1": "0",
       "finishesInDivision5Group1": "0",
       "finishesInDivision6Group1": "0",
-      "gamesPlayed": "137",
+      "gamesPlayed": "138",
       "gamesPlayedPlayoff": "15",
-      "goals": "383",
-      "goalsAgainst": "350",
-      "lastMatch0": "2",
+      "goals": "386",
+      "goalsAgainst": "353",
+      "lastMatch0": "3",
       "lastMatch1": "2",
       "lastMatch2": "2",
-      "lastMatch3": "1",
+      "lastMatch3": "2",
       "lastMatch4": "1",
       "lastMatch5": "-1",
       "lastMatch6": "-1",
       "lastMatch7": "-1",
       "lastMatch8": "-1",
       "lastMatch9": "-1",
-      "lastOpponent0": "1000465",
-      "lastOpponent1": "613317",
-      "lastOpponent2": "385566",
-      "lastOpponent3": "711863",
-      "lastOpponent4": "127846",
-      "lastOpponent5": "2144721",
-      "lastOpponent6": "262328",
-      "lastOpponent7": "1839239",
-      "lastOpponent8": "94660",
-      "lastOpponent9": "757005",
-      "leagueAppearances": "122",
+      "lastOpponent0": "187046",
+      "lastOpponent1": "1000465",
+      "lastOpponent2": "613317",
+      "lastOpponent3": "385566",
+      "lastOpponent4": "711863",
+      "lastOpponent5": "127846",
+      "lastOpponent6": "2144721",
+      "lastOpponent7": "262328",
+      "lastOpponent8": "1839239",
+      "lastOpponent9": "94660",
+      "leagueAppearances": "123",
       "losses": "56",
       "promotions": "6",
       "relegations": "1",
       "reputationtier": "1",
-      "skillRating": "1534",
-      "ties": "17",
-      "unbeatenstreak": "0",
+      "skillRating": "1536",
+      "ties": "18",
+      "unbeatenstreak": "1",
       "wins": "64",
       "wstreak": "0"
     }
   ],
   "collectionStatus": {
     "attempts": 1,
-    "checkedAt": "2026-12-14T21:53:20.000Z",
+    "checkedAt": "2026-12-14T22:08:41.000Z",
     "complete": true,
     "endpointFailures": {},
     "engine": "rust-collector",
@@ -658,7 +658,7 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 4,
+        "number": 16,
         "unit": "minutes"
       },
       "timestamp": 1797284939
@@ -1179,7 +1179,7 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 23,
+        "number": 35,
         "unit": "minutes"
       },
       "timestamp": 1797283782
@@ -1741,7 +1741,7 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 42,
+        "number": 54,
         "unit": "minutes"
       },
       "timestamp": 1797282663
@@ -3456,7 +3456,7 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 1,
+        "number": 2,
         "unit": "hours"
       },
       "timestamp": 1797278542
@@ -4691,7 +4691,7 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 10,
+        "number": 11,
         "unit": "days"
       },
       "timestamp": 1796335039
@@ -54851,7 +54851,7 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 4,
+        "number": 16,
         "unit": "minutes"
       },
       "timestamp": 1797284939
@@ -55372,7 +55372,7 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 23,
+        "number": 35,
         "unit": "minutes"
       },
       "timestamp": 1797283782
@@ -55934,7 +55934,7 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 42,
+        "number": 54,
         "unit": "minutes"
       },
       "timestamp": 1797282663
@@ -57649,7 +57649,7 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 1,
+        "number": 2,
         "unit": "hours"
       },
       "timestamp": 1797278542
@@ -58884,7 +58884,7 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 10,
+        "number": 11,
         "unit": "days"
       },
       "timestamp": 1796335039
@@ -69139,27 +69139,27 @@
         "winRate": "43"
       },
       {
-        "assists": "139",
+        "assists": "140",
         "cleanSheetsDef": "0",
         "cleanSheetsGK": "0",
         "favoritePosition": "midfielder",
-        "gamesPlayed": "123",
+        "gamesPlayed": "124",
         "goals": "67",
         "manOfTheMatch": "27",
         "name": "garrus92",
         "passSuccessRate": "76",
-        "passesMade": "2775",
+        "passesMade": "2803",
         "prevGoals": "2",
         "prevGoals1": "2",
         "prevGoals10": "0",
-        "prevGoals2": "2",
-        "prevGoals3": "1",
+        "prevGoals2": "1",
+        "prevGoals3": "2",
         "prevGoals4": "5",
-        "prevGoals5": "1",
+        "prevGoals5": "0",
         "prevGoals6": "3",
-        "prevGoals7": "1",
-        "prevGoals8": "1",
-        "prevGoals9": "0",
+        "prevGoals7": "2",
+        "prevGoals8": "0",
+        "prevGoals9": "1",
         "proHeight": "171",
         "proName": "M. Ozil",
         "proNationality": "27",
@@ -69169,9 +69169,9 @@
         "proStyle": "0",
         "ratingAve": "8.0",
         "redCards": "0",
-        "shotSuccessRate": "24",
+        "shotSuccessRate": "23",
         "tackleSuccessRate": "22",
-        "tacklesMade": "211",
+        "tacklesMade": "213",
         "winRate": "45"
       },
       {
@@ -69211,27 +69211,27 @@
         "winRate": "52"
       },
       {
-        "assists": "56",
+        "assists": "57",
         "cleanSheetsDef": "3",
         "cleanSheetsGK": "0",
         "favoritePosition": "forward",
-        "gamesPlayed": "124",
-        "goals": "145",
+        "gamesPlayed": "125",
+        "goals": "147",
         "manOfTheMatch": "26",
         "name": "We_Belen",
-        "passSuccessRate": "78",
-        "passesMade": "1636",
+        "passSuccessRate": "79",
+        "passesMade": "1649",
         "prevGoals": "5",
         "prevGoals1": "5",
-        "prevGoals10": "1",
-        "prevGoals2": "2",
-        "prevGoals3": "2",
+        "prevGoals10": "4",
+        "prevGoals2": "4",
+        "prevGoals3": "0",
         "prevGoals4": "3",
-        "prevGoals5": "3",
-        "prevGoals6": "7",
-        "prevGoals7": "4",
-        "prevGoals8": "3",
-        "prevGoals9": "5",
+        "prevGoals5": "5",
+        "prevGoals6": "5",
+        "prevGoals7": "6",
+        "prevGoals8": "2",
+        "prevGoals9": "3",
         "proHeight": "177",
         "proName": "Blerta",
         "proNationality": "27",
@@ -69244,21 +69244,21 @@
         "shotSuccessRate": "36",
         "tackleSuccessRate": "32",
         "tacklesMade": "66",
-        "winRate": "49"
+        "winRate": "48"
       },
       {
         "assists": "5",
         "cleanSheetsDef": "0",
         "cleanSheetsGK": "0",
         "favoritePosition": "forward",
-        "gamesPlayed": "20",
-        "goals": "7",
+        "gamesPlayed": "21",
+        "goals": "8",
         "manOfTheMatch": "1",
         "name": "scemo897",
         "passSuccessRate": "85",
-        "passesMade": "278",
-        "prevGoals": "0",
-        "prevGoals1": "0",
+        "passesMade": "299",
+        "prevGoals": "1",
+        "prevGoals1": "1",
         "prevGoals10": "0",
         "prevGoals2": "0",
         "prevGoals3": "0",
@@ -69277,10 +69277,10 @@
         "proStyle": "0",
         "ratingAve": "7.1",
         "redCards": "0",
-        "shotSuccessRate": "41",
+        "shotSuccessRate": "40",
         "tackleSuccessRate": "35",
-        "tacklesMade": "34",
-        "winRate": "40"
+        "tacklesMade": "35",
+        "winRate": "38"
       },
       {
         "assists": "3",
@@ -69359,23 +69359,23 @@
         "cleanSheetsDef": "1",
         "cleanSheetsGK": "0",
         "favoritePosition": "midfielder",
-        "gamesPlayed": "100",
+        "gamesPlayed": "101",
         "goals": "29",
         "manOfTheMatch": "12",
         "name": "Nyveex",
         "passSuccessRate": "83",
-        "passesMade": "1642",
+        "passesMade": "1661",
         "prevGoals": "1",
         "prevGoals1": "1",
-        "prevGoals10": "2",
+        "prevGoals10": "3",
         "prevGoals2": "0",
         "prevGoals3": "0",
         "prevGoals4": "3",
         "prevGoals5": "0",
-        "prevGoals6": "6",
-        "prevGoals7": "1",
+        "prevGoals6": "3",
+        "prevGoals7": "4",
         "prevGoals8": "0",
-        "prevGoals9": "3",
+        "prevGoals9": "0",
         "proHeight": "181",
         "proName": "Alisha",
         "proNationality": "56",
@@ -69385,22 +69385,22 @@
         "proStyle": "0",
         "ratingAve": "7.8",
         "redCards": "0",
-        "shotSuccessRate": "40",
+        "shotSuccessRate": "39",
         "tackleSuccessRate": "44",
-        "tacklesMade": "161",
-        "winRate": "46"
+        "tacklesMade": "164",
+        "winRate": "45"
       },
       {
         "assists": "3",
         "cleanSheetsDef": "1",
         "cleanSheetsGK": "0",
         "favoritePosition": "midfielder",
-        "gamesPlayed": "27",
+        "gamesPlayed": "28",
         "goals": "5",
         "manOfTheMatch": "0",
         "name": "Draigon000",
-        "passSuccessRate": "57",
-        "passesMade": "194",
+        "passSuccessRate": "56",
+        "passesMade": "201",
         "prevGoals": "0",
         "prevGoals1": "0",
         "prevGoals10": "0",
@@ -69421,10 +69421,10 @@
         "proStyle": "0",
         "ratingAve": "6.2",
         "redCards": "1",
-        "shotSuccessRate": "31",
+        "shotSuccessRate": "29",
         "tackleSuccessRate": "10",
-        "tacklesMade": "20",
-        "winRate": "48"
+        "tacklesMade": "21",
+        "winRate": "46"
       },
       {
         "assists": "0",

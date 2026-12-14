@@ -1,6 +1,15 @@
 [
   {
     "goalsAgainst": 3,
+    "goalsFor": 3,
+    "matchId": "253578401380116",
+    "month": "2026-12",
+    "opponent": "Il Rosa Nera",
+    "result": "4",
+    "timestamp": 1797286028
+  },
+  {
+    "goalsAgainst": 3,
     "goalsFor": 2,
     "matchId": "253502424780065",
     "month": "2026-12",

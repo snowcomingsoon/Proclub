@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-15T14:50:37.000Z",
+  "capturedAt": "2026-12-15T15:11:35.000Z",
   "club": [
     {
       "bestDivision": null,
@@ -49,7 +49,7 @@
   ],
   "collectionStatus": {
     "attempts": 1,
-    "checkedAt": "2026-12-15T14:50:37.000Z",
+    "checkedAt": "2026-12-15T15:11:35.000Z",
     "complete": true,
     "endpointFailures": {},
     "engine": "rust-collector",
@@ -4452,10 +4452,10 @@
           "details": {
             "clubId": 1949544,
             "customKit": {
-              "crestAssetId": "99160802",
-              "crestColor": "0",
+              "crestAssetId": "99160222",
+              "crestColor": "16777215",
               "customAwayKitId": "7648",
-              "customKeeperKitId": "5005",
+              "customKeeperKitId": "5013",
               "customKitId": "7605",
               "customThirdKitId": "7600",
               "dCustomKit": "0",
@@ -20265,10 +20265,10 @@
           "details": {
             "clubId": 1949544,
             "customKit": {
-              "crestAssetId": "99160802",
-              "crestColor": "0",
+              "crestAssetId": "99160222",
+              "crestColor": "16777215",
               "customAwayKitId": "7648",
-              "customKeeperKitId": "5005",
+              "customKeeperKitId": "5013",
               "customKitId": "7605",
               "customThirdKitId": "7600",
               "dCustomKit": "0",

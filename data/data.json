@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-16T19:47:12.000Z",
+  "capturedAt": "2026-12-16T20:03:12.000Z",
   "club": [
     {
       "bestDivision": "3",
@@ -49,7 +49,7 @@
   ],
   "collectionStatus": {
     "attempts": 1,
-    "checkedAt": "2026-12-16T19:47:12.000Z",
+    "checkedAt": "2026-12-16T20:03:12.000Z",
     "complete": true,
     "endpointFailures": {},
     "engine": "rust-collector",
@@ -4648,9 +4648,9 @@
             "customKit": {
               "crestAssetId": "99091109",
               "crestColor": "13543260",
-              "customAwayKitId": "7604",
+              "customAwayKitId": "7622",
               "customKeeperKitId": "5017",
-              "customKitId": "7607",
+              "customKitId": "7621",
               "customThirdKitId": "7632",
               "dCustomKit": "1",
               "kitAColor1": "3550016",
@@ -4658,7 +4658,7 @@
               "kitAColor3": "15921906",
               "kitAColor4": "15245824",
               "kitColor1": "14356498",
-              "kitColor2": "3421265",
+              "kitColor2": "3550016",
               "kitColor3": "15921906",
               "kitColor4": "15132367",
               "kitId": "1941505",
@@ -5306,7 +5306,7 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 1,
+        "number": 2,
         "unit": "days"
       },
       "timestamp": 1797278542
@@ -60691,9 +60691,9 @@
             "customKit": {
               "crestAssetId": "99091109",
               "crestColor": "13543260",
-              "customAwayKitId": "7604",
+              "customAwayKitId": "7622",
               "customKeeperKitId": "5017",
-              "customKitId": "7607",
+              "customKitId": "7621",
               "customThirdKitId": "7632",
               "dCustomKit": "1",
               "kitAColor1": "3550016",
@@ -60701,7 +60701,7 @@
               "kitAColor3": "15921906",
               "kitAColor4": "15245824",
               "kitColor1": "14356498",
-              "kitColor2": "3421265",
+              "kitColor2": "3550016",
               "kitColor3": "15921906",
               "kitColor4": "15132367",
               "kitId": "1941505",
@@ -61349,7 +61349,7 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 1,
+        "number": 2,
         "unit": "days"
       },
       "timestamp": 1797278542

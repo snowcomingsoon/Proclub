@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-17T23:11:06.000Z",
+  "capturedAt": "2026-12-17T23:42:29.000Z",
   "club": [
     {
       "bestDivision": "3",
@@ -49,7 +49,7 @@
   ],
   "collectionStatus": {
     "attempts": 1,
-    "checkedAt": "2026-12-17T23:11:06.000Z",
+    "checkedAt": "2026-12-17T23:42:29.000Z",
     "complete": true,
     "endpointFailures": {},
     "engine": "rust-collector",
@@ -617,8 +617,8 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 32,
-        "unit": "minutes"
+        "number": 1,
+        "unit": "hours"
       },
       "timestamp": 1797547089
     },
@@ -1220,8 +1220,8 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 54,
-        "unit": "minutes"
+        "number": 1,
+        "unit": "hours"
       },
       "timestamp": 1797545792
     },
@@ -2344,7 +2344,7 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 1,
+        "number": 2,
         "unit": "hours"
       },
       "timestamp": 1797543650
@@ -2906,7 +2906,7 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 1,
+        "number": 2,
         "unit": "hours"
       },
       "timestamp": 1797542467
@@ -4469,7 +4469,7 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 2,
+        "number": 3,
         "unit": "hours"
       },
       "timestamp": 1797539378
@@ -61074,8 +61074,8 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 32,
-        "unit": "minutes"
+        "number": 1,
+        "unit": "hours"
       },
       "timestamp": 1797547089
     },
@@ -61677,8 +61677,8 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 54,
-        "unit": "minutes"
+        "number": 1,
+        "unit": "hours"
       },
       "timestamp": 1797545792
     },
@@ -62801,7 +62801,7 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 1,
+        "number": 2,
         "unit": "hours"
       },
       "timestamp": 1797543650
@@ -63363,7 +63363,7 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 1,
+        "number": 2,
         "unit": "hours"
       },
       "timestamp": 1797542467
@@ -64926,7 +64926,7 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 2,
+        "number": 3,
         "unit": "hours"
       },
       "timestamp": 1797539378

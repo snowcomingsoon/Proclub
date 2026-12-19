@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-19T18:13:22.000Z",
+  "capturedAt": "2026-12-19T18:26:29.000Z",
   "club": [
     {
       "bestDivision": "3",
@@ -49,7 +49,7 @@
   ],
   "collectionStatus": {
     "attempts": 1,
-    "checkedAt": "2026-12-19T18:13:22.000Z",
+    "checkedAt": "2026-12-19T18:26:29.000Z",
     "complete": true,
     "endpointFailures": {},
     "engine": "rust-collector",
@@ -3577,7 +3577,7 @@
               "kitColor1": "15921906",
               "kitColor2": "592653",
               "kitColor3": "15921906",
-              "kitColor4": "592653",
+              "kitColor4": "15921906",
               "kitId": "598017",
               "kitThrdColor1": "11129066",
               "kitThrdColor2": "15921906",
@@ -64034,7 +64034,7 @@
               "kitColor1": "15921906",
               "kitColor2": "592653",
               "kitColor3": "15921906",
-              "kitColor4": "592653",
+              "kitColor4": "15921906",
               "kitId": "598017",
               "kitThrdColor1": "11129066",
               "kitThrdColor2": "15921906",

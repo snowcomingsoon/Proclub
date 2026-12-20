@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-20T19:02:03.000Z",
+  "capturedAt": "2026-12-20T19:08:12.000Z",
   "club": [
     {
       "bestDivision": "3",
@@ -49,7 +49,7 @@
   ],
   "collectionStatus": {
     "attempts": 1,
-    "checkedAt": "2026-12-20T19:02:03.000Z",
+    "checkedAt": "2026-12-20T19:08:12.000Z",
     "complete": true,
     "endpointFailures": {},
     "engine": "rust-collector",
@@ -2906,7 +2906,7 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 2,
+        "number": 3,
         "unit": "hours"
       },
       "timestamp": 1797782870
@@ -3005,14 +3005,14 @@
               "crestColor": "0",
               "customAwayKitId": "7623",
               "customKeeperKitId": "5002",
-              "customKitId": "7730",
+              "customKitId": "7630",
               "customThirdKitId": "7536",
               "dCustomKit": "3",
               "kitAColor1": "3421265",
               "kitAColor2": "2706590",
               "kitAColor3": "15921906",
               "kitAColor4": "15921906",
-              "kitColor1": "15921906",
+              "kitColor1": "592653",
               "kitColor2": "16773120",
               "kitColor3": "15921906",
               "kitColor4": "15921906",
@@ -67502,7 +67502,7 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 2,
+        "number": 3,
         "unit": "hours"
       },
       "timestamp": 1797782870
@@ -67601,14 +67601,14 @@
               "crestColor": "0",
               "customAwayKitId": "7623",
               "customKeeperKitId": "5002",
-              "customKitId": "7730",
+              "customKitId": "7630",
               "customThirdKitId": "7536",
               "dCustomKit": "3",
               "kitAColor1": "3421265",
               "kitAColor2": "2706590",
               "kitAColor3": "15921906",
               "kitAColor4": "15921906",
-              "kitColor1": "15921906",
+              "kitColor1": "592653",
               "kitColor2": "16773120",
               "kitColor3": "15921906",
               "kitColor4": "15921906",

@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-24T20:56:50.000Z",
+  "capturedAt": "2026-12-24T21:02:59.000Z",
   "club": [
     {
       "bestDivision": "3",
@@ -49,7 +49,7 @@
   ],
   "collectionStatus": {
     "attempts": 1,
-    "checkedAt": "2026-12-24T20:56:50.000Z",
+    "checkedAt": "2026-12-24T21:02:59.000Z",
     "complete": true,
     "endpointFailures": {},
     "engine": "rust-collector",
@@ -1938,7 +1938,7 @@
               "kitThrdColor2": "7191854",
               "kitThrdColor3": "16773120",
               "kitThrdColor4": "15921906",
-              "seasonalKitId": "1079894016",
+              "seasonalKitId": "1079894017",
               "seasonalTeamId": "131823",
               "selectedKitType": "2",
               "stadName": "Estadio José Z"
@@ -66534,7 +66534,7 @@
               "kitThrdColor2": "7191854",
               "kitThrdColor3": "16773120",
               "kitThrdColor4": "15921906",
-              "seasonalKitId": "1079894016",
+              "seasonalKitId": "1079894017",
               "seasonalTeamId": "131823",
               "selectedKitType": "2",
               "stadName": "Estadio José Z"

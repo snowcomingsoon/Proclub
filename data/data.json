@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-24T21:46:49.000Z",
+  "capturedAt": "2026-12-24T22:18:33.000Z",
   "club": [
     {
       "bestDivision": "3",
@@ -49,7 +49,7 @@
   ],
   "collectionStatus": {
     "attempts": 1,
-    "checkedAt": "2026-12-24T21:46:49.000Z",
+    "checkedAt": "2026-12-24T22:18:33.000Z",
     "complete": true,
     "endpointFailures": {},
     "engine": "rust-collector",
@@ -5359,7 +5359,7 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 6,
+        "number": 7,
         "unit": "days"
       },
       "timestamp": 1797545792
@@ -5921,7 +5921,7 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 6,
+        "number": 7,
         "unit": "days"
       },
       "timestamp": 1797544593
@@ -69955,7 +69955,7 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 6,
+        "number": 7,
         "unit": "days"
       },
       "timestamp": 1797545792
@@ -70517,7 +70517,7 @@
       },
       "sourceMatchType": "leagueMatch",
       "timeAgo": {
-        "number": 6,
+        "number": 7,
         "unit": "days"
       },
       "timestamp": 1797544593

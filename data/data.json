@@ -49,11 +49,16 @@
   ],
   "collectionStatus": {
     "attempts": 1,
-    "checkedAt": "2026-12-29T08:36:48.000Z",
-    "complete": true,
-    "endpointFailures": {},
+    "checkedAt": "2026-12-29T08:37:43.000Z",
+    "complete": false,
+    "endpointFailures": {
+      "club": "EA clubs/overallStats HTTP 403 (HTTP 403)",
+      "leagueMatch": "EA clubs/matches HTTP 403 (HTTP 403)",
+      "members": "EA members/stats HTTP 403 (HTTP 403)",
+      "playoffMatch": "EA clubs/matches HTTP 403 (HTTP 403)"
+    },
     "engine": "rust-collector",
-    "healthy": true,
+    "healthy": false,
     "issues": [],
     "stale": {},
     "startedAt": "2026-10-21T17:28:11.832Z"

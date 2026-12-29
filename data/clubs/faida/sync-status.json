@@ -1,12 +1,7 @@
 {
-  "checkedAt": "2026-12-29T09:08:36.000Z",
-  "complete": false,
+  "checkedAt": "2026-12-29T09:19:59.000Z",
+  "complete": true,
   "engine": "rust-collector",
-  "failures": {
-    "club": "EA clubs/overallStats HTTP 403 (HTTP 403)",
-    "leagueMatch": "EA clubs/matches HTTP 403 (HTTP 403)",
-    "members": "EA members/stats HTTP 403 (HTTP 403)",
-    "playoffMatch": "EA clubs/matches HTTP 403 (HTTP 403)"
-  },
+  "failures": {},
   "stale": {}
 }

@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-29T08:36:48.000Z",
+  "capturedAt": "2026-12-29T09:19:56.000Z",
   "club": [
     {
       "bestDivision": "3",
@@ -49,16 +49,11 @@
   ],
   "collectionStatus": {
     "attempts": 1,
-    "checkedAt": "2026-12-29T09:08:29.000Z",
-    "complete": false,
-    "endpointFailures": {
-      "club": "EA clubs/overallStats HTTP 403 (HTTP 403)",
-      "leagueMatch": "EA clubs/matches HTTP 403 (HTTP 403)",
-      "members": "EA members/stats HTTP 403 (HTTP 403)",
-      "playoffMatch": "EA clubs/matches HTTP 403 (HTTP 403)"
-    },
+    "checkedAt": "2026-12-29T09:19:56.000Z",
+    "complete": true,
+    "endpointFailures": {},
     "engine": "rust-collector",
-    "healthy": false,
+    "healthy": true,
     "issues": [],
     "stale": {},
     "startedAt": "2026-10-21T17:28:11.832Z"
